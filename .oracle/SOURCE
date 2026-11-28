@@ -1,0 +1,4 @@
+upstream: https://github.com/laixintao/iredis
+commit: f79b77864a96e57d6a76909f72a940c3643d32b4
+license: BSD-3-Clause
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
